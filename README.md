@@ -51,10 +51,11 @@ La funcionalidad define las operaciones básicas que la aplicación debe cumplir
 ## 6. Diseño
 El diseño inicial se plantea como un esquema simple que muestre los elementos esenciales de la aplicación.  
 La idea es que la pantalla principal tenga campos de entrada, un botón de cálculo y un área de resultados.  
-Este enfoque permite que el usuario entienda de inmediato cómo usar la aplicación, sin necesidad de instrucciones adicionales.  
+Este enfoque permite que el usuario entienda de inmediato cómo usar la aplicación, sin necesidad de instrucciones adicionales.
+Ver imagen 1 a continuación:
 
 <img src="https://github.com/aplacesabelle/Miapp/blob/main/pantalla.png" alt="Pantalla principal" width="400">
-
+Imagen 1
 
 ## Referencias
 - Ministerio de Energía de Chile. (2023, junio 29). *Estudio revela que el 73% del consumo energético de los hogares se destina a calefacción, climatización y agua caliente*. Gobierno de Chile. https://energia.gob.cl/noticias/nacional/estudio-revela-que-el-73-del-consumo-energetico-de-los-hogares-se-destina-calefaccionclimatizacion-y-agua-caliente  
