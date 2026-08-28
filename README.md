@@ -65,11 +65,5 @@ Imagen 1
 
 
 
-Referencias
-
-Ministerio de Energía de Chile. (2023, junio 29). Estudio revela que el 73% del consumo energético de los hogares se destina a calefacción, climatización y agua caliente. Gobierno de Chile. https://energia.gob.cl/noticias/nacional/estudio-revela-que-el-73-del-consumo-energetico-de-los-hogares-se-destina-calefaccionclimatizacion-y-agua-caliente
-Radio Bío Bío. (2019, junio 20). Fracaso de la licitación de medidores inteligentes en Chile: controversia por costos y rechazo ciudadano. BioBioChile. https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2019/03/11/bio-bio-asociacion-municipal-rechaza-instalar-medidores-inteligentes-por-falta-de-informacion.shtml
-Android Developers. (2019). Enfoque de prioridad de Kotlin en Android. Google. https://developer.android.com/kotlin/first?hl=es-419&utm_source
-
 
 
